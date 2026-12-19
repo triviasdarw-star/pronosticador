@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pronosticador Premier League</title>
+<style>
+:root{--bg:#f4f6f9;--card:#fff;--tx:#141a22;--mut:#5b6575;--line:#e2e6ec;--mod:#2563eb;--mer:#a3adbb;
+--ok:#166534;--okbg:#dcfce7;--warn:#854d0e;--warnbg:#fef3c7;--bad:#991b1b;--badbg:#fee2e2;--neu:#475569;--neubg:#eef1f5}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1218;--card:#161b24;--tx:#e8ecf2;--mut:#9aa5b5;--line:#252d3a;--mod:#60a5fa;--mer:#64748b;
+--ok:#86efac;--okbg:#12301d;--warn:#fcd34d;--warnbg:#3a2e0d;--bad:#fca5a5;--badbg:#3b1517;--neu:#b6c0cf;--neubg:#212937}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px 14px 40px}
+h1{font-size:1.45rem;margin:8px 0 2px}
+h2{font-size:1rem;margin:22px 0 8px;color:var(--mut);text-transform:capitalize}
+.sub{color:var(--mut);font-size:.9rem;margin:0 0 12px}
+.banner{border-radius:12px;padding:12px 14px;margin:12px 0;font-size:.92rem;border:1px solid var(--line)}
+.banner b{display:block;margin-bottom:2px}
+.banner.ok{background:var(--okbg);color:var(--ok)}
+.banner.warn{background:var(--warnbg);color:var(--warn)}
+.banner.bad{background:var(--badbg);color:var(--bad)}
+.banner.neu{background:var(--neubg);color:var(--neu)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0 0 12px}
+.card-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 10px;margin-bottom:6px}
+.card-h h3{font-size:1.05rem;margin:0}
+.hora{color:var(--mut);font-size:.85rem}
+.leyenda{display:flex;gap:14px;font-size:.78rem;color:var(--mut);margin:2px 0 6px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.fila{padding:8px 0;border-top:1px solid var(--line)}
+.fila-t{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.nom{font-weight:600;font-size:.95rem}
+.chip{font-size:.8rem;font-weight:700;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.chip.ok{background:var(--okbg);color:var(--ok)}
+.chip.warn{background:var(--warnbg);color:var(--warn)}
+.chip.bad{background:var(--badbg);color:var(--bad)}
+.chip.n{background:var(--neubg);color:var(--neu)}
+.barras{margin:6px 0 3px;display:grid;gap:3px}
+.bar{height:7px;border-radius:4px;background:var(--neubg);overflow:hidden}
+.fill{height:100%;border-radius:4px}
+.fill.mod{background:var(--mod)}
+.fill.mer{background:var(--mer)}
+.det{font-size:.8rem;color:var(--mut)}
+.avisos{margin:10px 0 0;padding:10px 12px 10px 28px;border-radius:10px;background:var(--warnbg);color:var(--warn);font-size:.85rem}
+.avisos li{margin:2px 0}
+.notas{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:22px;font-size:.9rem}
+.notas h2{margin:0 0 6px;color:var(--tx);text-transform:none}
+.notas ul{margin:0;padding-left:18px}
+.notas li{margin:5px 0}
+.pie{color:var(--mut);font-size:.8rem;margin-top:14px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<h1>⚽ Pronosticador Premier League</h1>
+<p class="sub" id="actualizado">Cargando…</p>
+<div id="banner"></div>
+<div id="lista"></div>
+<section class="notas">
+<h2>Tener en cuenta</h2>
+<ul>
+<li><b>Es un modelo simple.</b> Solo usa los goles de partidos anteriores. No sabe de lesiones, sanciones, rotaciones, clima ni motivación.</li>
+<li><b>Las cuotas ya traen el margen de la casa.</b> Un valor esperado positivo sobre el papel casi nunca se sostiene en la realidad.</li>
+<li><b>EV (valor esperado)</b> es la ganancia promedio por cada unidad apostada <i>si</i> las probabilidades del modelo fueran correctas. No es una garantía ni una predicción del resultado.</li>
+<li><b>Las diferencias grandes con el mercado</b> suelen ser errores del modelo, no ofertas. Equipos recién ascendidos y partidos de equipos muy fuertes son los casos típicos.</li>
+<li>Esto no es asesoría financiera. Solo para mayores de edad: apuesta únicamente lo que puedas perder y haz pausas si el juego deja de ser entretenido.</li>
+</ul>
+</section>
+<p class="pie">Datos: football-data.co.uk y The Odds API. Cuotas: la mejor disponible entre las casas consultadas.</p>
+</main>
+<script>
+function el(tag, cls, txt) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (txt !== undefined) e.textContent = txt;
+  return e;
+}
+const pct = x => (x == null ? '—' : Math.round(x * 100) + '%');
+const evTxt = x => (x == null ? '—' : (x >= 0 ? '+' : '−') + Math.abs(Math.round(x * 100)) + '%');
+const TZ = 'America/Bogota';
+
+function claseEv(ev, sospechoso) {
+  if (ev == null) return 'n';
+  if (ev >= 0.05) return sospechoso ? 'warn' : 'ok';
+  if (ev <= -0.05) return 'bad';
+  return 'n';
+}
+
+function barra(tipo, v) {
+  const b = el('div', 'bar');
+  const f = el('div', 'fill ' + tipo);
+  f.style.width = (v == null ? 0 : Math.max(0, Math.min(1, v)) * 100) + '%';
+  b.append(f);
+  return b;
+}
+
+function tarjeta(m) {
+  const c = el('article', 'card');
+  const h = el('div', 'card-h');
+  h.append(el('h3', null, m.local + ' vs ' + m.visita));
+  h.append(el('span', 'hora', new Date(m.inicio).toLocaleTimeString('es-CO', {hour: '2-digit', minute: '2-digit', timeZone: TZ}) + ' (hora Colombia)'));
+  c.append(h);
+  const ley = el('div', 'leyenda');
+  const a = el('span'); const da = el('span', 'dot'); da.style.background = 'var(--mod)'; a.append(da, 'Modelo');
+  const b = el('span'); const db = el('span', 'dot'); db.style.background = 'var(--mer)'; b.append(db, 'Mercado (cuotas)');
+  ley.append(a, b);
+  c.append(ley);
+
+  const filas = [['L', 'Gana ' + m.local], ['E', 'Empate'], ['V', 'Gana ' + m.visita], ['O25', 'Más de 2.5 goles']];
+  for (const [k, nombre] of filas) {
+    const pm = m.modelo ? m.modelo[k] : null;
+    const pk = m.mercado ? m.mercado[k] : null;
+    const ev = m.ev ? m.ev[k] : null;
+    const cu = m.cuotas ? m.cuotas[k] : null;
+    const fila = el('div', 'fila');
+    const top = el('div', 'fila-t');
+    top.append(el('span', 'nom', nombre));
+    top.append(el('span', 'chip ' + claseEv(ev, m.ev_sospechoso), 'EV ' + evTxt(ev)));
+    fila.append(top);
+    const bs = el('div', 'barras');
+    bs.append(barra('mod', pm), barra('mer', pk));
+    fila.append(bs);
+    let det = 'Modelo ' + pct(pm) + ' · Mercado ' + pct(pk);
+    if (cu) det += ' · Mejor cuota ' + cu[0] + ' (' + cu[1] + ')';
+    fila.append(el('div', 'det', det));
+    c.append(fila);
+  }
+  if (m.avisos && m.avisos.length) {
+    const ul = el('ul', 'avisos');
+    for (const t of m.avisos) ul.append(el('li', null, t));
+    c.append(ul);
+  }
+  return c;
+}
+
+function banner(d) {
+  const cont = document.getElementById('banner');
+  cont.textContent = '';
+  const m = d.metricas;
+  let cls, titulo, texto;
+  if (!m) {
+    cls = 'neu'; titulo = 'Sin prueba histórica';
+    texto = 'No hubo suficientes partidos para medir qué tan bien funciona el modelo. Tómalo con mucha cautela.';
+  } else {
+    const dif = m.ll_modelo - m.ll_mercado;
+    if (dif <= 0) { cls = 'ok'; titulo = 'En la prueba histórica el modelo iguala o supera al mercado'; }
+    else if (dif < 0.01) { cls = 'warn'; titulo = 'En la prueba histórica el modelo queda muy cerca del mercado'; }
+    else { cls = 'bad'; titulo = 'En la prueba histórica el modelo NO supera al mercado'; }
+    texto = 'Probado con ' + m.partidos + ' partidos de la temporada ' + m.temporada +
+      ': error del modelo ' + m.ll_modelo.toFixed(3) + ' vs mercado ' + m.ll_mercado.toFixed(3) +
+      ' (menor es mejor). Aciertos: modelo ' + pct(m.acierto_modelo) + ', mercado ' + pct(m.acierto_mercado) + '.';
+    if (cls === 'bad') texto += ' Si las cuotas saben más que el modelo, sus valores esperados no son fiables: úsalos solo como curiosidad.';
+    if (m.partidos < 100) texto += ' La muestra es pequeña, así que la conclusión es provisional.';
+  }
+  const bn = el('div', 'banner ' + cls);
+  bn.append(el('b', null, titulo), document.createTextNode(texto));
+  cont.append(bn);
+}
+
+function render(d) {
+  const gen = new Date(d.generado);
+  let t = 'Actualizado: ' + gen.toLocaleString('es-CO', {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: TZ}) + ' (hora Colombia)';
+  if (d.creditos_restantes != null) t += ' · Créditos de cuotas restantes este mes: ' + d.creditos_restantes;
+  document.getElementById('actualizado').textContent = t;
+  banner(d);
+  const lista = document.getElementById('lista');
+  lista.textContent = '';
+  const ps = d.partidos || [];
+  if (!ps.length) {
+    const b = el('div', 'banner neu');
+    b.append(el('b', null, 'No hay partidos próximos con cuotas publicadas'), document.createTextNode('La página se actualiza sola dos veces al día.'));
+    lista.append(b);
+    return;
+  }
+  let dia = '';
+  for (const m of ps) {
+    const f = new Date(m.inicio).toLocaleDateString('es-CO', {weekday: 'long', day: 'numeric', month: 'long', timeZone: TZ});
+    if (f !== dia) { lista.append(el('h2', null, f)); dia = f; }
+    lista.append(tarjeta(m));
+  }
+}
+
+async function cargar() {
+  const urls = ['data/results.json?t=' + Date.now()];
+  const host = location.hostname, repo = location.pathname.split('/')[1];
+  if (host.endsWith('.github.io') && repo) {
+    urls.push('https://raw.githubusercontent.com/' + host.split('.')[0] + '/' + repo + '/main/data/results.json?t=' + Date.now());
+  }
+  const res = await Promise.allSettled(urls.map(u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
+  const ok = res.filter(x => x.status === 'fulfilled').map(x => x.value);
+  if (!ok.length) throw new Error('sin datos');
+  ok.sort((a, b) => new Date(b.generado) - new Date(a.generado));
+  return ok[0];
+}
+
+cargar().then(render).catch(() => {
+  document.getElementById('actualizado').textContent = 'Todavía no hay datos.';
+  const b = el('div', 'banner warn');
+  b.append(el('b', null, 'Aún no se ha generado ningún pronóstico'),
+    document.createTextNode('En GitHub entra a la pestaña Actions, abre «Actualizar pronósticos» y pulsa «Run workflow». Cuando termine, recarga esta página.'));
+  document.getElementById('lista').append(b);
+});
+</script>
+</body>
+</html>
