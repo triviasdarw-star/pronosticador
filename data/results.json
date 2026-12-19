@@ -1,0 +1,921 @@
+{
+ "generado": "2026-12-19T03:33:49.271514+00:00",
+ "liga": "Premier League",
+ "creditos_restantes": "492",
+ "metricas": {
+  "temporada": "2627",
+  "partidos": 147,
+  "acierto_modelo": 0.48299319727891155,
+  "acierto_mercado": 0.46938775510204084,
+  "ll_modelo": 1.0361644685640379,
+  "ll_mercado": 1.0372177051951723
+ },
+ "partidos": [
+  {
+   "local": "Brentford",
+   "visita": "Newcastle United",
+   "inicio": "2026-12-19T12:30:00+00:00",
+   "modelo": {
+    "L": 0.486,
+    "E": 0.2344,
+    "V": 0.2795,
+    "O25": 0.5832
+   },
+   "mercado": {
+    "L": 0.491,
+    "E": 0.249,
+    "V": 0.26
+   },
+   "cuotas": {
+    "L": [
+     2.02,
+     "Betfair"
+    ],
+    "V": [
+     3.95,
+     "Betfair"
+    ],
+    "E": [
+     3.95,
+     "Smarkets"
+    ],
+    "O25": [
+     1.6,
+     "Grosvenor"
+    ]
+   },
+   "ev": {
+    "L": -0.0183,
+    "E": -0.074,
+    "V": 0.1042,
+    "O25": -0.0669
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Bournemouth",
+   "visita": "Coventry City",
+   "inicio": "2026-12-19T15:00:00+00:00",
+   "modelo": {
+    "L": 0.6944,
+    "E": 0.17,
+    "V": 0.1356,
+    "O25": 0.6812
+   },
+   "mercado": {
+    "L": 0.6829,
+    "E": 0.1911,
+    "V": 0.126
+   },
+   "cuotas": {
+    "L": [
+     1.43,
+     "Betfair"
+    ],
+    "V": [
+     8.6,
+     "Betfair"
+    ],
+    "E": [
+     5.25,
+     "Unibet (UK)"
+    ]
+   },
+   "ev": {
+    "L": -0.007,
+    "E": -0.1074,
+    "V": 0.1661
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 15
+   },
+   "ev_sospechoso": false,
+   "avisos": [
+    "Pocos datos de Coventry City (15 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados."
+   ]
+  },
+  {
+   "local": "Leeds United",
+   "visita": "Fulham",
+   "inicio": "2026-12-19T15:00:00+00:00",
+   "modelo": {
+    "L": 0.4573,
+    "E": 0.277,
+    "V": 0.2657,
+    "O25": 0.4032
+   },
+   "mercado": {
+    "L": 0.5271,
+    "E": 0.2598,
+    "V": 0.2132
+   },
+   "cuotas": {
+    "V": [
+     4.8,
+     "Smarkets"
+    ],
+    "L": [
+     1.87,
+     "Betfair"
+    ],
+    "E": [
+     3.8,
+     "Betfair"
+    ],
+    "O25": [
+     1.95,
+     "Casumo"
+    ]
+   },
+   "ev": {
+    "L": -0.1448,
+    "E": 0.0525,
+    "V": 0.2753,
+    "O25": -0.2137
+   },
+   "partidos_datos": {
+    "local": 91,
+    "visita": 167
+   },
+   "ev_sospechoso": true,
+   "avisos": [
+    "Un valor esperado tan alto casi siempre indica un error del modelo, no una oportunidad real."
+   ]
+  },
+  {
+   "local": "Manchester City",
+   "visita": "Hull City",
+   "inicio": "2026-12-19T15:00:00+00:00",
+   "modelo": {
+    "L": 0.5069,
+    "E": 0.2574,
+    "V": 0.2357,
+    "O25": 0.4523
+   },
+   "mercado": {
+    "L": 0.7699,
+    "E": 0.1389,
+    "V": 0.0911
+   },
+   "cuotas": {
+    "V": [
+     12.0,
+     "Smarkets"
+    ],
+    "L": [
+     1.26,
+     "Smarkets"
+    ],
+    "E": [
+     7.6,
+     "Smarkets"
+    ]
+   },
+   "ev": {
+    "L": -0.3613,
+    "E": 0.9564,
+    "V": 1.8279
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 15
+   },
+   "ev_sospechoso": true,
+   "avisos": [
+    "Pocos datos de Hull City (15 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados.",
+    "Un valor esperado tan alto casi siempre indica un error del modelo, no una oportunidad real.",
+    "El modelo difiere más de 15 puntos del mercado. El mercado suele saber cosas que el modelo no (lesiones, alineaciones, sanciones)."
+   ]
+  },
+  {
+   "local": "Liverpool",
+   "visita": "Tottenham Hotspur",
+   "inicio": "2026-12-19T17:30:00+00:00",
+   "modelo": {
+    "L": 0.5904,
+    "E": 0.214,
+    "V": 0.1956,
+    "O25": 0.5867
+   },
+   "mercado": {
+    "L": 0.5124,
+    "E": 0.2449,
+    "V": 0.2427
+   },
+   "cuotas": {
+    "L": [
+     1.92,
+     "Betfair"
+    ],
+    "V": [
+     4.2,
+     "Smarkets"
+    ],
+    "E": [
+     4.0,
+     "Smarkets"
+    ],
+    "O25": [
+     1.6,
+     "Grosvenor"
+    ]
+   },
+   "ev": {
+    "L": 0.1336,
+    "E": -0.144,
+    "V": -0.1785,
+    "O25": -0.0613
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Brighton and Hove Albion",
+   "visita": "Ipswich Town",
+   "inicio": "2026-12-20T14:00:00+00:00",
+   "modelo": {
+    "L": 0.7438,
+    "E": 0.1548,
+    "V": 0.1014,
+    "O25": 0.6597
+   },
+   "mercado": {
+    "L": 0.7228,
+    "E": 0.1705,
+    "V": 0.1067
+   },
+   "cuotas": {
+    "L": [
+     1.35,
+     "Betfair"
+    ],
+    "V": [
+     10.5,
+     "Smarkets"
+    ],
+    "E": [
+     6.0,
+     "Smarkets"
+    ]
+   },
+   "ev": {
+    "L": 0.0041,
+    "E": -0.071,
+    "V": 0.0645
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 53
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Sunderland",
+   "visita": "Crystal Palace",
+   "inicio": "2026-12-20T14:00:00+00:00",
+   "modelo": {
+    "L": 0.4115,
+    "E": 0.2769,
+    "V": 0.3116,
+    "O25": 0.4221
+   },
+   "mercado": {
+    "L": 0.4078,
+    "E": 0.2839,
+    "V": 0.3083
+   },
+   "cuotas": {
+    "V": [
+     3.25,
+     "Smarkets"
+    ],
+    "L": [
+     2.5,
+     "Smarkets"
+    ],
+    "E": [
+     3.4,
+     "Smarkets"
+    ],
+    "O25": [
+     2.12,
+     "Matchbook"
+    ]
+   },
+   "ev": {
+    "L": 0.0287,
+    "E": -0.0585,
+    "V": 0.0127,
+    "O25": -0.1052
+   },
+   "partidos_datos": {
+    "local": 53,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Nottingham Forest",
+   "visita": "Everton",
+   "inicio": "2026-12-20T14:00:00+00:00",
+   "modelo": {
+    "L": 0.4295,
+    "E": 0.2816,
+    "V": 0.289,
+    "O25": 0.3982
+   },
+   "mercado": {
+    "L": 0.4446,
+    "E": 0.2844,
+    "V": 0.271
+   },
+   "cuotas": {
+    "V": [
+     3.75,
+     "Smarkets"
+    ],
+    "L": [
+     2.22,
+     "Smarkets"
+    ],
+    "E": [
+     3.45,
+     "Smarkets"
+    ],
+    "O25": [
+     2.14,
+     "Matchbook"
+    ]
+   },
+   "ev": {
+    "L": -0.0466,
+    "E": -0.0286,
+    "V": 0.0836,
+    "O25": -0.1479
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Arsenal",
+   "visita": "Manchester United",
+   "inicio": "2026-12-20T16:30:00+00:00",
+   "modelo": {
+    "L": 0.696,
+    "E": 0.1837,
+    "V": 0.1203,
+    "O25": 0.5748
+   },
+   "mercado": {
+    "L": 0.6909,
+    "E": 0.1768,
+    "V": 0.1323
+   },
+   "cuotas": {
+    "L": [
+     1.42,
+     "Betfair"
+    ],
+    "V": [
+     8.0,
+     "Grosvenor"
+    ],
+    "E": [
+     5.9,
+     "Betfair"
+    ]
+   },
+   "ev": {
+    "L": -0.0116,
+    "E": 0.0838,
+    "V": -0.0379
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Chelsea",
+   "visita": "Aston Villa",
+   "inicio": "2026-12-21T20:00:00+00:00",
+   "modelo": {
+    "L": 0.4537,
+    "E": 0.224,
+    "V": 0.3223,
+    "O25": 0.6584
+   },
+   "mercado": {
+    "L": 0.468,
+    "E": 0.2498,
+    "V": 0.2822
+   },
+   "cuotas": {
+    "V": [
+     3.55,
+     "Smarkets"
+    ],
+    "L": [
+     2.1,
+     "Smarkets"
+    ],
+    "E": [
+     3.95,
+     "Smarkets"
+    ],
+    "O25": [
+     1.54,
+     "Grosvenor"
+    ]
+   },
+   "ev": {
+    "L": -0.0473,
+    "E": -0.1152,
+    "V": 0.1443,
+    "O25": 0.0139
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Aston Villa",
+   "visita": "Leeds United",
+   "inicio": "2026-12-26T12:30:00+00:00",
+   "modelo": {
+    "L": 0.4588,
+    "E": 0.2536,
+    "V": 0.2876,
+    "O25": 0.5037
+   },
+   "mercado": {
+    "L": 0.4133,
+    "E": 0.2734,
+    "V": 0.3133
+   },
+   "cuotas": {
+    "L": [
+     2.36,
+     "Betfair"
+    ],
+    "V": [
+     3.15,
+     "Betfair"
+    ],
+    "E": [
+     3.5,
+     "Betfred (UK)"
+    ],
+    "O25": [
+     1.85,
+     "Grosvenor"
+    ]
+   },
+   "ev": {
+    "L": 0.0828,
+    "E": -0.1125,
+    "V": -0.094,
+    "O25": -0.0682
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 91
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Tottenham Hotspur",
+   "visita": "Bournemouth",
+   "inicio": "2026-12-26T15:00:00+00:00",
+   "modelo": {
+    "L": 0.3919,
+    "E": 0.2517,
+    "V": 0.3564,
+    "O25": 0.5345
+   },
+   "mercado": {
+    "L": 0.4442,
+    "E": 0.2652,
+    "V": 0.2906
+   },
+   "cuotas": {
+    "V": [
+     3.35,
+     "Betfair"
+    ],
+    "L": [
+     2.2,
+     "Betfair"
+    ],
+    "E": [
+     3.65,
+     "Betfair"
+    ],
+    "O25": [
+     1.75,
+     "Grosvenor"
+    ]
+   },
+   "ev": {
+    "L": -0.1378,
+    "E": -0.0812,
+    "V": 0.1939,
+    "O25": -0.0645
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Ipswich Town",
+   "visita": "Brentford",
+   "inicio": "2026-12-26T15:00:00+00:00",
+   "modelo": {
+    "L": 0.176,
+    "E": 0.197,
+    "V": 0.627,
+    "O25": 0.6343
+   },
+   "mercado": {
+    "L": 0.2398,
+    "E": 0.2401,
+    "V": 0.5201
+   },
+   "cuotas": {
+    "V": [
+     1.83,
+     "Betfred (UK)"
+    ],
+    "L": [
+     4.2,
+     "Betfair"
+    ],
+    "E": [
+     4.1,
+     "Betfair"
+    ],
+    "O25": [
+     1.64,
+     "Grosvenor"
+    ]
+   },
+   "ev": {
+    "L": -0.2608,
+    "E": -0.1922,
+    "V": 0.1474,
+    "O25": 0.0402
+   },
+   "partidos_datos": {
+    "local": 53,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Fulham",
+   "visita": "Brighton and Hove Albion",
+   "inicio": "2026-12-26T15:00:00+00:00",
+   "modelo": {
+    "L": 0.3074,
+    "E": 0.2673,
+    "V": 0.4253,
+    "O25": 0.457
+   },
+   "mercado": {
+    "L": 0.2665,
+    "E": 0.2645,
+    "V": 0.469
+   },
+   "cuotas": {
+    "V": [
+     2.05,
+     "Unibet (UK)"
+    ],
+    "L": [
+     3.85,
+     "Betfair"
+    ],
+    "E": [
+     3.65,
+     "Betfair"
+    ],
+    "O25": [
+     1.77,
+     "Grosvenor"
+    ]
+   },
+   "ev": {
+    "L": 0.1834,
+    "E": -0.0243,
+    "V": -0.1281,
+    "O25": -0.191
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Everton",
+   "visita": "Sunderland",
+   "inicio": "2026-12-26T15:00:00+00:00",
+   "modelo": {
+    "L": 0.4377,
+    "E": 0.2984,
+    "V": 0.2639,
+    "O25": 0.3357
+   },
+   "mercado": {
+    "L": 0.5109,
+    "E": 0.2708,
+    "V": 0.2183
+   },
+   "cuotas": {
+    "L": [
+     1.88,
+     "Smarkets"
+    ],
+    "V": [
+     4.9,
+     "Betfair"
+    ],
+    "E": [
+     3.6,
+     "Betfair"
+    ],
+    "O25": [
+     2.05,
+     "Grosvenor"
+    ]
+   },
+   "ev": {
+    "L": -0.1771,
+    "E": 0.0743,
+    "V": 0.2929,
+    "O25": -0.3119
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 53
+   },
+   "ev_sospechoso": true,
+   "avisos": [
+    "Un valor esperado tan alto casi siempre indica un error del modelo, no una oportunidad real."
+   ]
+  },
+  {
+   "local": "Hull City",
+   "visita": "Liverpool",
+   "inicio": "2026-12-26T17:30:00+00:00",
+   "modelo": {
+    "L": 0.4029,
+    "E": 0.2745,
+    "V": 0.3226,
+    "O25": 0.4337
+   },
+   "mercado": {
+    "L": 0.1859,
+    "E": 0.2159,
+    "V": 0.5982
+   },
+   "cuotas": {
+    "L": [
+     5.6,
+     "Betfair"
+    ],
+    "V": [
+     1.61,
+     "Betfair"
+    ],
+    "E": [
+     4.7,
+     "Betfair"
+    ],
+    "O25": [
+     1.62,
+     "Grosvenor"
+    ]
+   },
+   "ev": {
+    "L": 1.2563,
+    "E": 0.2904,
+    "V": -0.4807,
+    "O25": -0.2974
+   },
+   "partidos_datos": {
+    "local": 15,
+    "visita": 167
+   },
+   "ev_sospechoso": true,
+   "avisos": [
+    "Pocos datos de Hull City (15 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados.",
+    "Un valor esperado tan alto casi siempre indica un error del modelo, no una oportunidad real.",
+    "El modelo difiere más de 15 puntos del mercado. El mercado suele saber cosas que el modelo no (lesiones, alineaciones, sanciones)."
+   ]
+  },
+  {
+   "local": "Newcastle United",
+   "visita": "Manchester City",
+   "inicio": "2026-12-26T20:00:00+00:00",
+   "modelo": {
+    "L": 0.286,
+    "E": 0.2321,
+    "V": 0.4818,
+    "O25": 0.5985
+   },
+   "mercado": {
+    "L": 0.2488,
+    "E": 0.2347,
+    "V": 0.5165
+   },
+   "cuotas": {
+    "V": [
+     1.86,
+     "Betfair"
+    ],
+    "L": [
+     4.0,
+     "Betfair"
+    ],
+    "E": [
+     4.2,
+     "Betfair"
+    ]
+   },
+   "ev": {
+    "L": 0.1441,
+    "E": -0.0251,
+    "V": -0.1038
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Coventry City",
+   "visita": "Chelsea",
+   "inicio": "2026-12-27T14:00:00+00:00",
+   "modelo": {
+    "L": 0.1957,
+    "E": 0.1876,
+    "V": 0.6167,
+    "O25": 0.715
+   },
+   "mercado": {
+    "L": 0.2252,
+    "E": 0.2271,
+    "V": 0.5477
+   },
+   "cuotas": {
+    "V": [
+     1.75,
+     "888sport"
+    ],
+    "L": [
+     4.4,
+     "Betfair"
+    ],
+    "E": [
+     4.3,
+     "Betfair"
+    ]
+   },
+   "ev": {
+    "L": -0.1389,
+    "E": -0.1932,
+    "V": 0.0791
+   },
+   "partidos_datos": {
+    "local": 15,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": [
+    "Pocos datos de Coventry City (15 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados."
+   ]
+  },
+  {
+   "local": "Manchester United",
+   "visita": "Nottingham Forest",
+   "inicio": "2026-12-27T16:30:00+00:00",
+   "modelo": {
+    "L": 0.441,
+    "E": 0.2492,
+    "V": 0.3098,
+    "O25": 0.5332
+   },
+   "mercado": {
+    "L": 0.4489,
+    "E": 0.2613,
+    "V": 0.2899
+   },
+   "cuotas": {
+    "L": [
+     2.16,
+     "Betfair"
+    ],
+    "V": [
+     3.4,
+     "Betfair"
+    ],
+    "E": [
+     3.7,
+     "Betfair"
+    ],
+    "O25": [
+     1.73,
+     "LeoVegas"
+    ]
+   },
+   "ev": {
+    "L": -0.0475,
+    "E": -0.0778,
+    "V": 0.0534,
+    "O25": -0.0776
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Crystal Palace",
+   "visita": "Arsenal",
+   "inicio": "2026-12-27T19:00:00+00:00",
+   "modelo": {
+    "L": 0.1499,
+    "E": 0.2128,
+    "V": 0.6373,
+    "O25": 0.5144
+   },
+   "mercado": {
+    "L": 0.1458,
+    "E": 0.2018,
+    "V": 0.6523
+   },
+   "cuotas": {
+    "V": [
+     1.46,
+     "Betfair"
+    ],
+    "L": [
+     7.0,
+     "Betfair"
+    ],
+    "E": [
+     4.8,
+     "Betfair"
+    ],
+    "O25": [
+     1.56,
+     "Grosvenor"
+    ]
+   },
+   "ev": {
+    "L": 0.0493,
+    "E": 0.0216,
+    "V": -0.0696,
+    "O25": -0.1975
+   },
+   "partidos_datos": {
+    "local": 167,
+    "visita": 167
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  }
+ ]
+}
