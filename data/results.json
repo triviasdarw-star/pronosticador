@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-31T01:53:22.531844+00:00",
+ "generado": "2026-12-31T13:55:17.820182+00:00",
  "liga": "Premier League",
- "creditos_restantes": "444",
+ "creditos_restantes": "442",
  "metricas": {
   "temporada": "2627",
-  "partidos": 167,
-  "acierto_modelo": 0.49700598802395207,
-  "acierto_mercado": 0.48502994011976047,
-  "ll_modelo": 1.0280516410118237,
-  "ll_mercado": 1.027947718119464
+  "partidos": 177,
+  "acierto_modelo": 0.5028248587570622,
+  "acierto_mercado": 0.4971751412429379,
+  "ll_modelo": 1.0242179888912004,
+  "ll_mercado": 1.0182870540860056
  },
  "partidos": [
   {
@@ -16,15 +16,15 @@
    "visita": "Everton",
    "inicio": "2027-01-01T20:00:00+00:00",
    "modelo": {
-    "L": 0.4739,
-    "E": 0.2802,
-    "V": 0.2459,
-    "O25": 0.3813
+    "L": 0.4969,
+    "E": 0.2742,
+    "V": 0.2289,
+    "O25": 0.3889
    },
    "mercado": {
-    "L": 0.5274,
-    "E": 0.265,
-    "V": 0.2076
+    "L": 0.5255,
+    "E": 0.2668,
+    "V": 0.2077
    },
    "cuotas": {
     "V": [
@@ -32,11 +32,11 @@
      "Matchbook"
     ],
     "L": [
-     1.85,
+     1.87,
      "Matchbook"
     ],
     "E": [
-     3.7,
+     3.65,
      "Matchbook"
     ],
     "O25": [
@@ -45,38 +45,36 @@
     ]
    },
    "ev": {
-    "L": -0.1232,
-    "E": 0.0367,
-    "V": 0.254,
-    "O25": -0.2298
+    "L": -0.0708,
+    "E": 0.0008,
+    "V": 0.1675,
+    "O25": -0.2144
    },
    "partidos_datos": {
-    "local": 93,
-    "visita": 169
+    "local": 94,
+    "visita": 170
    },
-   "ev_sospechoso": true,
-   "avisos": [
-    "Un valor esperado tan alto casi siempre indica un error del modelo, no una oportunidad real."
-   ]
+   "ev_sospechoso": false,
+   "avisos": []
   },
   {
    "local": "Brighton and Hove Albion",
    "visita": "Manchester United",
    "inicio": "2027-01-02T12:30:00+00:00",
    "modelo": {
-    "L": 0.5667,
-    "E": 0.2174,
-    "V": 0.2159,
-    "O25": 0.5994
+    "L": 0.5518,
+    "E": 0.2225,
+    "V": 0.2258,
+    "O25": 0.5882
    },
    "mercado": {
-    "L": 0.5274,
-    "E": 0.2342,
-    "V": 0.2384
+    "L": 0.5221,
+    "E": 0.235,
+    "V": 0.243
    },
    "cuotas": {
     "L": [
-     1.86,
+     1.87,
      "Matchbook"
     ],
     "V": [
@@ -84,18 +82,23 @@
      "Matchbook"
     ],
     "E": [
-     4.3,
+     4.2,
      "Matchbook"
+    ],
+    "O25": [
+     1.55,
+     "Grosvenor"
     ]
    },
    "ev": {
-    "L": 0.0542,
-    "E": -0.0653,
-    "V": -0.0933
+    "L": 0.0318,
+    "E": -0.0657,
+    "V": -0.0518,
+    "O25": -0.0883
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 169
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": false,
    "avisos": []
@@ -105,38 +108,38 @@
    "visita": "Ipswich Town",
    "inicio": "2027-01-02T15:00:00+00:00",
    "modelo": {
-    "L": 0.8487,
-    "E": 0.1058,
-    "V": 0.0455,
-    "O25": 0.6772
+    "L": 0.8598,
+    "E": 0.0992,
+    "V": 0.0411,
+    "O25": 0.6877
    },
    "mercado": {
-    "L": 0.8014,
-    "E": 0.1299,
-    "V": 0.0687
+    "L": 0.8165,
+    "E": 0.1208,
+    "V": 0.0628
    },
    "cuotas": {
     "L": [
-     1.2,
+     1.18,
      "Matchbook"
     ],
     "V": [
-     18.48,
-     "Smarkets"
+     20.0,
+     "Matchbook"
     ],
     "E": [
-     8.4,
+     9.0,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": 0.0184,
-    "E": -0.1115,
-    "V": -0.1589
+    "L": 0.0145,
+    "E": -0.1074,
+    "V": -0.1787
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 55
+    "local": 170,
+    "visita": 56
    },
    "ev_sospechoso": false,
    "avisos": []
@@ -146,23 +149,23 @@
    "visita": "Crystal Palace",
    "inicio": "2027-01-02T15:00:00+00:00",
    "modelo": {
-    "L": 0.5854,
-    "E": 0.2151,
-    "V": 0.1996,
-    "O25": 0.5877
+    "L": 0.5908,
+    "E": 0.2141,
+    "V": 0.1951,
+    "O25": 0.5854
    },
    "mercado": {
-    "L": 0.5843,
-    "E": 0.225,
-    "V": 0.1907
+    "L": 0.5841,
+    "E": 0.2244,
+    "V": 0.1915
    },
    "cuotas": {
     "L": [
-     1.67,
+     1.66,
      "Matchbook"
     ],
     "V": [
-     5.5,
+     5.6,
      "Matchbook"
     ],
     "E": [
@@ -175,14 +178,14 @@
     ]
    },
    "ev": {
-    "L": -0.0224,
-    "E": -0.0537,
-    "V": 0.0976,
-    "O25": -0.0303
+    "L": -0.0192,
+    "E": -0.0579,
+    "V": 0.0923,
+    "O25": -0.034
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 169
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": false,
    "avisos": []
@@ -192,42 +195,42 @@
    "visita": "Coventry City",
    "inicio": "2027-01-02T15:00:00+00:00",
    "modelo": {
-    "L": 0.7874,
-    "E": 0.1294,
-    "V": 0.0832,
-    "O25": 0.7306
+    "L": 0.8056,
+    "E": 0.1192,
+    "V": 0.0752,
+    "O25": 0.7547
    },
    "mercado": {
-    "L": 0.7596,
-    "E": 0.1448,
-    "V": 0.0956
+    "L": 0.7663,
+    "E": 0.1423,
+    "V": 0.0914
    },
    "cuotas": {
     "V": [
-     12.5,
+     13.0,
      "Matchbook"
     ],
     "L": [
-     1.28,
-     "Coral"
+     1.26,
+     "Matchbook"
     ],
     "E": [
-     7.2,
+     7.4,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": 0.0079,
-    "E": -0.0685,
-    "V": 0.0402
+    "L": 0.015,
+    "E": -0.1178,
+    "V": -0.0226
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 17
+    "local": 170,
+    "visita": 18
    },
    "ev_sospechoso": false,
    "avisos": [
-    "Pocos datos de Coventry City (17 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados."
+    "Pocos datos de Coventry City (18 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados."
    ]
   },
   {
@@ -235,15 +238,15 @@
    "visita": "Fulham",
    "inicio": "2027-01-02T15:00:00+00:00",
    "modelo": {
-    "L": 0.4528,
-    "E": 0.2689,
-    "V": 0.2784,
-    "O25": 0.4386
+    "L": 0.4516,
+    "E": 0.2676,
+    "V": 0.2808,
+    "O25": 0.4445
    },
    "mercado": {
-    "L": 0.5002,
-    "E": 0.272,
-    "V": 0.2278
+    "L": 0.5026,
+    "E": 0.2703,
+    "V": 0.2271
    },
    "cuotas": {
     "V": [
@@ -259,19 +262,19 @@
      "Matchbook"
     ],
     "O25": [
-     2.12,
+     2.06,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": -0.1217,
-    "E": -0.0186,
-    "V": 0.2806,
-    "O25": -0.0702
+    "L": -0.1238,
+    "E": -0.0233,
+    "V": 0.2915,
+    "O25": -0.0843
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 169
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": true,
    "avisos": [
@@ -283,15 +286,15 @@
    "visita": "Hull City",
    "inicio": "2027-01-02T15:00:00+00:00",
    "modelo": {
-    "L": 0.2667,
-    "E": 0.3029,
-    "V": 0.4304,
-    "O25": 0.3242
+    "L": 0.3206,
+    "E": 0.2981,
+    "V": 0.3813,
+    "O25": 0.3526
    },
    "mercado": {
-    "L": 0.4744,
-    "E": 0.2838,
-    "V": 0.2418
+    "L": 0.4749,
+    "E": 0.2842,
+    "V": 0.2408
    },
    "cuotas": {
     "V": [
@@ -303,7 +306,7 @@
      "Betfair"
     ],
     "E": [
-     3.5,
+     3.45,
      "Betfair"
     ],
     "O25": [
@@ -312,18 +315,18 @@
     ]
    },
    "ev": {
-    "L": -0.4507,
-    "E": 0.0602,
-    "V": 0.8507,
-    "O25": -0.2414
+    "L": -0.3395,
+    "E": 0.0286,
+    "V": 0.6394,
+    "O25": -0.1748
    },
    "partidos_datos": {
-    "local": 55,
-    "visita": 17
+    "local": 56,
+    "visita": 18
    },
    "ev_sospechoso": true,
    "avisos": [
-    "Pocos datos de Hull City (17 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados.",
+    "Pocos datos de Hull City (18 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados.",
     "Un valor esperado tan alto casi siempre indica un error del modelo, no una oportunidad real.",
     "El modelo difiere más de 15 puntos del mercado. El mercado suele saber cosas que el modelo no (lesiones, alineaciones, sanciones)."
    ]
@@ -333,43 +336,43 @@
    "visita": "Aston Villa",
    "inicio": "2027-01-02T17:30:00+00:00",
    "modelo": {
-    "L": 0.3807,
-    "E": 0.2464,
-    "V": 0.3729,
-    "O25": 0.5605
+    "L": 0.3976,
+    "E": 0.2434,
+    "V": 0.359,
+    "O25": 0.5736
    },
    "mercado": {
-    "L": 0.4114,
-    "E": 0.261,
-    "V": 0.3276
+    "L": 0.4139,
+    "E": 0.258,
+    "V": 0.328
    },
    "cuotas": {
     "V": [
-     3.05,
+     3.1,
      "Matchbook"
     ],
     "L": [
-     2.42,
+     2.36,
      "Matchbook"
     ],
     "E": [
-     3.75,
+     3.8,
      "Matchbook"
     ],
     "O25": [
-     1.69,
+     1.64,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": -0.0787,
-    "E": -0.0761,
-    "V": 0.1374,
-    "O25": -0.0527
+    "L": -0.0617,
+    "E": -0.075,
+    "V": 0.1129,
+    "O25": -0.0593
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 169
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": false,
    "avisos": []
@@ -379,23 +382,23 @@
    "visita": "Newcastle United",
    "inicio": "2027-01-03T14:00:00+00:00",
    "modelo": {
-    "L": 0.4403,
-    "E": 0.2277,
-    "V": 0.3321,
-    "O25": 0.6439
+    "L": 0.45,
+    "E": 0.2258,
+    "V": 0.3242,
+    "O25": 0.65
    },
    "mercado": {
-    "L": 0.5309,
-    "E": 0.235,
-    "V": 0.2341
+    "L": 0.5344,
+    "E": 0.2353,
+    "V": 0.2303
    },
    "cuotas": {
     "L": [
-     1.84,
+     1.83,
      "Smarkets"
     ],
     "V": [
-     4.3,
+     4.4,
      "Smarkets"
     ],
     "E": [
@@ -408,14 +411,14 @@
     ]
    },
    "ev": {
-    "L": -0.1899,
-    "E": -0.0209,
-    "V": 0.4279,
-    "O25": 0.0045
+    "L": -0.1766,
+    "E": -0.0288,
+    "V": 0.4264,
+    "O25": 0.014
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 169
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": true,
    "avisos": [
@@ -427,43 +430,43 @@
    "visita": "Tottenham Hotspur",
    "inicio": "2027-01-03T16:30:00+00:00",
    "modelo": {
-    "L": 0.6664,
-    "E": 0.1888,
-    "V": 0.1448,
-    "O25": 0.6104
+    "L": 0.6546,
+    "E": 0.1955,
+    "V": 0.1499,
+    "O25": 0.5903
    },
    "mercado": {
-    "L": 0.5669,
-    "E": 0.2261,
-    "V": 0.207
+    "L": 0.5664,
+    "E": 0.2274,
+    "V": 0.2063
    },
    "cuotas": {
     "L": [
-     1.73,
-     "Betfair"
+     1.71,
+     "Smarkets"
     ],
     "V": [
-     4.9,
+     5.0,
      "Smarkets"
     ],
     "E": [
-     4.5,
+     4.4,
      "Smarkets"
     ],
     "O25": [
-     1.65,
+     1.64,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": 0.1528,
-    "E": -0.1503,
-    "V": -0.2903,
-    "O25": 0.0071
+    "L": 0.1194,
+    "E": -0.1399,
+    "V": -0.2504,
+    "O25": -0.032
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 169
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": false,
    "avisos": []
@@ -473,43 +476,43 @@
    "visita": "Brentford",
    "inicio": "2027-01-05T19:30:00+00:00",
    "modelo": {
-    "L": 0.6042,
-    "E": 0.2238,
-    "V": 0.172,
-    "O25": 0.5079
+    "L": 0.5963,
+    "E": 0.2258,
+    "V": 0.1778,
+    "O25": 0.5086
    },
    "mercado": {
-    "L": 0.6222,
-    "E": 0.2094,
-    "V": 0.1685
+    "L": 0.6135,
+    "E": 0.2138,
+    "V": 0.1727
    },
    "cuotas": {
     "L": [
-     1.53,
+     1.58,
      "Matchbook"
     ],
     "V": [
-     6.2,
-     "Matchbook"
+     6.0,
+     "Betfred (UK)"
     ],
     "E": [
      4.6,
      "Matchbook"
     ],
     "O25": [
-     1.58,
+     1.63,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": -0.0755,
-    "E": 0.0294,
-    "V": 0.0663,
-    "O25": -0.1975
+    "L": -0.0578,
+    "E": 0.0388,
+    "V": 0.067,
+    "O25": -0.171
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 169
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": false,
    "avisos": []
@@ -519,15 +522,15 @@
    "visita": "Aston Villa",
    "inicio": "2027-01-05T19:30:00+00:00",
    "modelo": {
-    "L": 0.3156,
-    "E": 0.2621,
-    "V": 0.4223,
-    "O25": 0.4807
+    "L": 0.3243,
+    "E": 0.2622,
+    "V": 0.4135,
+    "O25": 0.483
    },
    "mercado": {
-    "L": 0.3405,
-    "E": 0.2679,
-    "V": 0.3916
+    "L": 0.3375,
+    "E": 0.2681,
+    "V": 0.3944
    },
    "cuotas": {
     "V": [
@@ -535,11 +538,11 @@
      "Matchbook"
     ],
     "L": [
-     2.88,
-     "Betfred (UK)"
+     2.94,
+     "Matchbook"
     ],
     "E": [
-     3.6,
+     3.65,
      "Matchbook"
     ],
     "O25": [
@@ -548,14 +551,14 @@
     ]
    },
    "ev": {
-    "L": -0.0911,
-    "E": -0.0565,
-    "V": 0.0305,
-    "O25": -0.1396
+    "L": -0.0466,
+    "E": -0.0431,
+    "V": 0.0091,
+    "O25": -0.1355
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 169
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": false,
    "avisos": []
@@ -565,20 +568,20 @@
    "visita": "Bournemouth",
    "inicio": "2027-01-05T19:30:00+00:00",
    "modelo": {
-    "L": 0.5394,
-    "E": 0.2348,
-    "V": 0.2258,
-    "O25": 0.5335
+    "L": 0.523,
+    "E": 0.2403,
+    "V": 0.2367,
+    "O25": 0.5213
    },
    "mercado": {
-    "L": 0.5517,
-    "E": 0.231,
-    "V": 0.2173
+    "L": 0.554,
+    "E": 0.2328,
+    "V": 0.2131
    },
    "cuotas": {
     "V": [
-     4.8,
-     "Matchbook"
+     5.0,
+     "Smarkets"
     ],
     "L": [
      1.74,
@@ -594,14 +597,14 @@
     ]
    },
    "ev": {
-    "L": -0.0614,
-    "E": -0.014,
-    "V": 0.0839,
-    "O25": -0.109
+    "L": -0.09,
+    "E": 0.0092,
+    "V": 0.1836,
+    "O25": -0.1295
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 169
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": false,
    "avisos": []
@@ -611,47 +614,47 @@
    "visita": "Hull City",
    "inicio": "2027-01-05T19:30:00+00:00",
    "modelo": {
-    "L": 0.3063,
-    "E": 0.2918,
-    "V": 0.4019,
-    "O25": 0.3698
+    "L": 0.3797,
+    "E": 0.2802,
+    "V": 0.3402,
+    "O25": 0.4159
    },
    "mercado": {
-    "L": 0.5723,
-    "E": 0.2415,
-    "V": 0.1863
+    "L": 0.596,
+    "E": 0.2352,
+    "V": 0.1688
    },
    "cuotas": {
     "V": [
-     5.6,
+     6.2,
      "Matchbook"
     ],
     "L": [
-     1.67,
-     "Betfred (UK)"
+     1.62,
+     "Smarkets"
     ],
     "E": [
-     4.0,
-     "Paddy Power"
+     4.2,
+     "Matchbook"
     ],
     "O25": [
-     1.9,
+     1.89,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": -0.4884,
-    "E": 0.1672,
-    "V": 1.2505,
-    "O25": -0.2974
+    "L": -0.385,
+    "E": 0.1766,
+    "V": 1.1092,
+    "O25": -0.214
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 17
+    "local": 170,
+    "visita": 18
    },
    "ev_sospechoso": true,
    "avisos": [
-    "Pocos datos de Hull City (17 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados.",
+    "Pocos datos de Hull City (18 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados.",
     "Un valor esperado tan alto casi siempre indica un error del modelo, no una oportunidad real.",
     "El modelo difiere más de 15 puntos del mercado. El mercado suele saber cosas que el modelo no (lesiones, alineaciones, sanciones)."
    ]
@@ -661,15 +664,15 @@
    "visita": "Liverpool",
    "inicio": "2027-01-05T20:15:00+00:00",
    "modelo": {
-    "L": 0.2529,
-    "E": 0.2591,
-    "V": 0.4881,
-    "O25": 0.4597
+    "L": 0.2345,
+    "E": 0.2518,
+    "V": 0.5137,
+    "O25": 0.4726
    },
    "mercado": {
-    "L": 0.2069,
-    "E": 0.2375,
-    "V": 0.5557
+    "L": 0.203,
+    "E": 0.2373,
+    "V": 0.5597
    },
    "cuotas": {
     "V": [
@@ -677,27 +680,27 @@
      "Betfair"
     ],
     "L": [
-     4.9,
+     5.0,
      "Betfair"
     ],
     "E": [
-     4.0,
-     "Paddy Power"
+     4.1,
+     "Betfair"
     ],
     "O25": [
-     1.73,
+     1.74,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": 0.239,
-    "E": 0.0362,
-    "V": -0.1605,
-    "O25": -0.2048
+    "L": 0.1725,
+    "E": 0.0325,
+    "V": -0.1165,
+    "O25": -0.1776
    },
    "partidos_datos": {
-    "local": 55,
-    "visita": 169
+    "local": 56,
+    "visita": 170
    },
    "ev_sospechoso": false,
    "avisos": []
@@ -707,43 +710,43 @@
    "visita": "Chelsea",
    "inicio": "2027-01-06T19:30:00+00:00",
    "modelo": {
-    "L": 0.3219,
-    "E": 0.2311,
-    "V": 0.447,
-    "O25": 0.6229
+    "L": 0.2988,
+    "E": 0.2292,
+    "V": 0.472,
+    "O25": 0.6204
    },
    "mercado": {
-    "L": 0.2495,
-    "E": 0.2492,
-    "V": 0.5013
+    "L": 0.2284,
+    "E": 0.2459,
+    "V": 0.5257
    },
    "cuotas": {
     "V": [
-     1.93,
+     1.84,
      "Matchbook"
     ],
     "L": [
-     4.0,
-     "Betfred (UK)"
+     4.4,
+     "Matchbook"
     ],
     "E": [
-     3.8,
+     4.0,
      "Matchbook"
     ],
     "O25": [
-     1.72,
+     1.7,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": 0.2875,
-    "E": -0.1217,
-    "V": -0.1373,
-    "O25": 0.0715
+    "L": 0.3145,
+    "E": -0.0831,
+    "V": -0.1315,
+    "O25": 0.0546
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 169
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": true,
    "avisos": [
@@ -755,15 +758,15 @@
    "visita": "Coventry City",
    "inicio": "2027-01-06T19:30:00+00:00",
    "modelo": {
-    "L": 0.4286,
-    "E": 0.2332,
-    "V": 0.3382,
-    "O25": 0.6188
+    "L": 0.4086,
+    "E": 0.2345,
+    "V": 0.3569,
+    "O25": 0.6165
    },
    "mercado": {
-    "L": 0.4429,
-    "E": 0.2644,
-    "V": 0.2928
+    "L": 0.4431,
+    "E": 0.2655,
+    "V": 0.2913
    },
    "cuotas": {
     "V": [
@@ -771,7 +774,7 @@
      "Matchbook"
     ],
     "L": [
-     2.16,
+     2.18,
      "Matchbook"
     ],
     "E": [
@@ -779,23 +782,23 @@
      "Matchbook"
     ],
     "O25": [
-     1.78,
+     1.79,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": -0.0741,
-    "E": -0.1489,
-    "V": 0.1329,
-    "O25": 0.1015
+    "L": -0.1093,
+    "E": -0.1439,
+    "V": 0.1956,
+    "O25": 0.1036
    },
    "partidos_datos": {
-    "local": 55,
-    "visita": 17
+    "local": 56,
+    "visita": 18
    },
    "ev_sospechoso": false,
    "avisos": [
-    "Pocos datos de Coventry City (17 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados."
+    "Pocos datos de Coventry City (18 partidos en el historial). Los equipos recién ascendidos suelen estar mal estimados."
    ]
   },
   {
@@ -803,43 +806,43 @@
    "visita": "Tottenham Hotspur",
    "inicio": "2027-01-06T19:30:00+00:00",
    "modelo": {
-    "L": 0.3853,
-    "E": 0.2669,
-    "V": 0.3478,
-    "O25": 0.468
+    "L": 0.3784,
+    "E": 0.2678,
+    "V": 0.3537,
+    "O25": 0.4647
    },
    "mercado": {
-    "L": 0.2859,
-    "E": 0.2577,
+    "L": 0.2811,
+    "E": 0.2624,
     "V": 0.4564
    },
    "cuotas": {
     "L": [
-     3.4,
-     "Paddy Power"
+     3.5,
+     "Betfair"
     ],
     "V": [
-     2.1,
-     "Unibet (UK)"
+     2.12,
+     "Betfair"
     ],
     "E": [
-     3.65,
-     "Matchbook"
+     3.7,
+     "Betfair"
     ],
     "O25": [
-     1.77,
+     1.81,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": 0.31,
-    "E": -0.0258,
-    "V": -0.2696,
-    "O25": -0.1716
+    "L": 0.3245,
+    "E": -0.009,
+    "V": -0.2501,
+    "O25": -0.1589
    },
    "partidos_datos": {
-    "local": 169,
-    "visita": 169
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": true,
    "avisos": [
@@ -851,43 +854,84 @@
    "visita": "Manchester City",
    "inicio": "2027-01-06T20:15:00+00:00",
    "modelo": {
-    "L": 0.2643,
-    "E": 0.253,
-    "V": 0.4827,
+    "L": 0.2862,
+    "E": 0.2563,
+    "V": 0.4575,
     "O25": 0.4915
    },
    "mercado": {
-    "L": 0.315,
-    "E": 0.2601,
-    "V": 0.4249
+    "L": 0.2908,
+    "E": 0.2595,
+    "V": 0.4496
    },
    "cuotas": {
     "L": [
-     3.1,
+     3.45,
      "Matchbook"
     ],
     "V": [
-     2.26,
-     "Matchbook"
+     2.16,
+     "Grosvenor"
     ],
     "E": [
-     3.7,
+     3.75,
      "Matchbook"
     ],
     "O25": [
-     1.77,
+     1.75,
      "Matchbook"
     ]
    },
    "ev": {
-    "L": -0.1806,
-    "E": -0.0638,
-    "V": 0.0908,
-    "O25": -0.1301
+    "L": -0.0127,
+    "E": -0.0388,
+    "V": -0.0118,
+    "O25": -0.1398
    },
    "partidos_datos": {
-    "local": 93,
-    "visita": 169
+    "local": 94,
+    "visita": 170
+   },
+   "ev_sospechoso": false,
+   "avisos": []
+  },
+  {
+   "local": "Manchester United",
+   "visita": "Newcastle United",
+   "inicio": "2027-01-07T20:00:00+00:00",
+   "modelo": {
+    "L": 0.3913,
+    "E": 0.2332,
+    "V": 0.3755,
+    "O25": 0.6252
+   },
+   "mercado": {
+    "L": 0.4468,
+    "E": 0.2465,
+    "V": 0.3068
+   },
+   "cuotas": {
+    "L": [
+     2.15,
+     "Paddy Power"
+    ],
+    "V": [
+     3.15,
+     "Betfair"
+    ],
+    "E": [
+     3.95,
+     "Betfair"
+    ]
+   },
+   "ev": {
+    "L": -0.1587,
+    "E": -0.0788,
+    "V": 0.1828
+   },
+   "partidos_datos": {
+    "local": 170,
+    "visita": 170
    },
    "ev_sospechoso": false,
    "avisos": []
